@@ -1,0 +1,17 @@
+name: crypto_macro_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - requests
+  - sqlite
+  - pip
+  - pip:
+      - yfinance
+      - python-binance
+      - statsmodels
+      - matplotlib
+      - tabulate

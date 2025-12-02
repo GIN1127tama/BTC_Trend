@@ -15,4 +15,7 @@ dependencies:
       - statsmodels
       - matplotlib
       - tabulate
+<<<<<<< HEAD
       - pandas_datareader
+=======
+>>>>>>> 55c6c1bb9b1f8a1320cb5bf77442a2be54a8bc85
